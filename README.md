@@ -52,8 +52,8 @@ You need Docker and a [Gemini API key](https://aistudio.google.com/apikey).
 1. Clone the repo and create your settings file:
 
    ```bash
-   git clone https://github.com/jayceebasa/EnokiMentalHealthChatbot.git
-   cd EnokiMentalHealthChatbot
+   git clone https://github.com/jayceebasa/Enoki.git
+   cd Enoki
    cp .env.example .env
    ```
 
@@ -97,4 +97,4 @@ static/       styles, scripts, and images
 
 ## Team
 
-Built by [everyone who contributed](https://github.com/jayceebasa/EnokiMentalHealthChatbot/graphs/contributors).
+Built by [everyone who contributed](https://github.com/jayceebasa/Enoki/graphs/contributors).
